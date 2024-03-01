@@ -1,10 +1,12 @@
 <b>[-] Cliente:</b>
 
-[+] Acessa o aplicativo e realiza o cadastro do automóvel, oferecendo as especificações do veiculo em questão.
+[+] Acessa o aplicativo, realiza o cadastro do automóvel, oferecendo as especificações do veiculo seu veículo.
 
-[+] Informe o objetivo de rota a ser percorrido.
+[+] Informa seu o destino de viagem.
 
-[+] Selecione, através do filtro, qual combustível deseja utilizar ao longo da rota.
+_[+] Seleciona qual será o modo da viagem: Mais econômico ou mais sustentável_
+
+[+] Selecione qual combustível sustentável deseja utilizar ao longo da rota.
 
 [+] Selecione o objetivo da rota, se quer priorizar economia ou sustentabilidade.
 
@@ -17,3 +19,4 @@
 [+] Analisa qual é a melhor rota para o combustível selecionado no filtro.
 
 [+] Retorna a melhor rota calculada com os parametros fornecidos.
+***
