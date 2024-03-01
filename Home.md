@@ -1,8 +1,14 @@
-🌱 Promovendo caminhos mais sustentáveis. Você na direção sustentável! 
+<p align="center">
+  <img alt="Logo" align="center" src ="https://github.com/httpDerpyy/green-way-projeto/blob/main/logo.png" width="400" height="400"></img>
+<p>
 
-###
+<p align="center"> 🌱 Promovendo caminhos mais sustentáveis. Você na direção sustentável! 🌱 </p>
 
-🚚 Nosso objetivo principal é promover o uso de combustíveis alternativos, como elétricos, gás e etanol, ao fornecer aos usuários sugestões de rotas mais eficientes e sustentáveis. Através de algoritmos inteligentes, o aplicativo busca otimizar tanto o custo quanto o consumo de veículos movidos a combustíveis sustentáveis, incentivando uma mudança positiva para o meio ambiente e para a economia dos usuários. 
+
+***
+
+
+Nosso objetivo principal é promover o uso de combustíveis alternativos, como elétricos, gás e etanol, ao fornecer aos usuários sugestões de rotas mais eficientes e sustentáveis. Através de algoritmos inteligentes, o aplicativo busca otimizar tanto o custo quanto o consumo de veículos movidos a combustíveis sustentáveis, incentivando uma mudança positiva para o meio ambiente e para a economia dos usuários. 
 
 ## Autores
 
