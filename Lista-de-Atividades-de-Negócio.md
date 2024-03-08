@@ -1,12 +1,16 @@
 ## <b>Cliente</b>
 
 [+] Acessa o aplicativo GreenWay e realiza o cadastro de perfil, fornecendo dados pessoais (Nome, telefone e endereço).
+* Entrada: Informa dados pessoais do cliente. Exemplo:(Nome completo, telefone, endereço).
 
-[+] Solicita alteração do perfil, informando os dados que serão atualizados e seus novos valores.
+[+] Edita perfil.
+* Entrada: Informa os dados pessoais do cliente que serão atualizados e seus novos valores.
 
-[+] Realiza o cadastro do automóvel, oferecendo as especificações de modelo e placa do carro.
+[+] Realiza o cadastro do automóvel.
+* Entrada: Informa especificações de modelo e placa do veículo.
 
-[+] Solicita cálculo de rota, informando seu o destino de viagem e o veículo que será utilizado.
+[+] Solicita cálculo de rota.
+* Entrada: Informa destino da viagem e o veículo que será utilizado.
 
 ## <b>Servidor</b>
 
