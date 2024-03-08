@@ -3,7 +3,7 @@
 [+] Realiza o cadastro de perfil.
 * Entrada: Informa dados pessoais do cliente (Nome completo, telefone, endereço).
 
-[+] Edita perfil.
+[+] Edita dados do perfil.
 * Entrada: Informa os dados pessoais do cliente que serão atualizados e seus novos valores.
 
 [+] Realiza o cadastro do veículo.
