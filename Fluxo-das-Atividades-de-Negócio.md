@@ -1,7 +1,7 @@
 
 ## Processo de Cadastro
 
-![Captura de tela 2024-03-08 185309](https://github.com/httpDerpyy/green-way-projeto/assets/91479667/81604458-782a-4ebb-9f55-ee086c69b315)
+![Captura de tela 2024-03-08 ee](https://github.com/httpDerpyy/green-way-projeto/assets/91479667/b8a67060-9c79-4351-a456-7cbde354470f)
 
 ## Processo de Editar Perfil
 
