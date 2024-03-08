@@ -1,6 +1,6 @@
 ## Processo de Cadastro 
 
-![WhatsApp Image 2024-03-07 at 13 57 13](https://github.com/httpDerpyy/green-way-projeto/assets/84588132/da3293c2-531f-4761-95cf-396779a6119f)
+![Captura de tela 2024-03-08 180737](https://github.com/httpDerpyy/green-way-projeto/assets/91479667/d9f46c8b-6e69-4184-93db-dbc727c78968)
 
 ## Edição do Perfil
 
