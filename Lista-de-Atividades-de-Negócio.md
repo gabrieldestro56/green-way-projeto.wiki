@@ -14,15 +14,15 @@
 
 ## <b>GreenWay</b>
 
-[+] Recebe as informações de cadastro do cliente e salva no banco de dados.
+[+] Armazena dados do cliente na base de dados.
 
-[+] Recebe as informações de cadastro do automóvel e salva no banco de dados.
+[+] Armazena dados do veículo na base de dados.
 
-[+] Recebe solicitação de alteração de perfil e salva os dados atualizados no banco de dados.
+[+] Recebe solicitação de edição de perfil do cliente e armazena dados atualizados na base de dados.
 
-[+] Recebe o destino do automóvel e calcula estatísticas da viagem.
+[+] Recebe a rota de destino do veículo e calcula estatísticas da viagem.
 
-[+] Retorna o relatório com a melhor rota sustentável calculada com os parâmetros fornecidos.
-* Saída: Retorna relatório da rota solicitada pelo cliente.
+[+] Retorna o relatório da rota.
+* Saída: Retorna relatório da rota solicitada pelo cliente através dos parâmetros fornecidos.
 
 ***
