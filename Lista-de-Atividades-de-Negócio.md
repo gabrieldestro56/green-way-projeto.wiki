@@ -1,6 +1,6 @@
 <b>[-] Cliente:</b>
 
-[+] Acessa o aplicativo GreenWay e realiza o cadastro de perfil, fornecendo dados pessoais (Nome, telefone e endereço).
+* Acessa o aplicativo GreenWay e realiza o cadastro de perfil, fornecendo dados pessoais (Nome, telefone e endereço).
 
 [+] Solicita alteração do perfil, informando os dados que serão atualizados e seus novos valores.
 
