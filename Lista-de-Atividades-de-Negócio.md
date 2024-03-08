@@ -1,22 +1,23 @@
 <b>[-] Cliente:</b>
 
-[+] Acessa o aplicativo, realiza o cadastro do automóvel, oferecendo as especificações do veiculo seu veículo.
+[+] Acessa o aplicativo GreenWay e realiza o cadastro de perfil, fornecendo dados pessoais (Nome, telefone e endereço).
 
-[+] Informa seu o destino de viagem.
+[+] Solicita alteração do perfil, informando os dados que serão atualizados e seus novos valores.
 
-_[+] Seleciona qual será o modo da viagem: Mais econômico ou mais sustentável_
+[+] Realiza o cadastro do automóvel, oferecendo as especificações de modelo e placa do carro.
 
-[+] Selecione qual combustível sustentável deseja utilizar ao longo da rota.
-
-[+] Selecione o objetivo da rota, se quer priorizar economia ou sustentabilidade.
+[+] Solicita cálculo de rota, informando seu o destino de viagem e o veículo que será utilizado.
 
 <b>[-] Servidor:</b>
 
-[+] Recebe as informações de cadastro do automóvel.
+[+] Recebe as informações de cadastro do cliente e salva no banco de dados.
 
-[+] Recebe o destino do automóvel.
+[+] Recebe as informações de cadastro do automóvel e salva no banco de dados.
 
-[+] Analisa qual é a melhor rota para o combustível selecionado no filtro.
+[+] Recebe solicitação de alteração de perfil e salva os dados atualizados no banco de dados.
 
-[+] Retorna a melhor rota calculada com os parametros fornecidos.
+[+] Recebe o destino do automóvel e calcula estatísticas da viagem.
+
+[+] Retorna o relatório com a melhor rota sustentável calculada com os parâmetros fornecidos.
+
 ***
