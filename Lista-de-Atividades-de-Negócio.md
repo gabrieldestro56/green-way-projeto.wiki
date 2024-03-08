@@ -1,6 +1,6 @@
 ## <b>Cliente</b>
 
-[+] Realiza o cadastro de perfil do cliente.
+[+] Realiza o cadastro de perfil.
 * Entrada: Informa dados pessoais do cliente (Nome completo, telefone, endereço).
 
 [+] Edita perfil.
