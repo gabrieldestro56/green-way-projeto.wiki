@@ -4,10 +4,9 @@
 
 ## Edição do Perfil
 
-***
+
 
 
 ## Solicitação de Serviço
 
-***
 ![WhatsApp Image 2024-03-08 at 15 14 55](https://github.com/httpDerpyy/green-way-projeto/assets/84588132/1c18b7f3-e255-4696-a206-cf1cfd8ce3c7)
