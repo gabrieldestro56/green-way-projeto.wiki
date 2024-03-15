@@ -1,6 +1,6 @@
 ## <b>Cliente</b>
 
-[+] Realiza o cadastro de perfil.
+[+] Realizar o cadastro de perfil.
 * Entrada: Informa dados pessoais do cliente (Nome completo, telefone, endereço).
 
 [+] Editar dados do perfil.
@@ -16,12 +16,14 @@
 * Entrada: Preenche as informações da rota.
 
 [+] Solicitar cálculo de rota.
+* Saída: Informações da rota e informações do veículo.
 
 [+] Utilizar rota gerada.
 
 ## <b>GreenWay</b>
 
 [+] Receber a rota de destino do veículo.
+* Entrada: Informações da rota e informações do veículo.
 
 [+] Calcular estatísticas da viagem.
 
