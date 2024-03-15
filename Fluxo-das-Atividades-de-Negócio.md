@@ -7,7 +7,7 @@
 
 ## Processo de Edição de Perfil
 
-<img width="714" alt="Screenshot 2024-03-15 at 18 10 35" src="https://github.com/httpDerpyy/green-way-projeto/assets/103201200/ac05b62c-0af0-403b-9622-715119367aad">
+<img width="707" alt="Screenshot 2024-03-15 at 18 17 03" src="https://github.com/httpDerpyy/green-way-projeto/assets/103201200/7dd77ba0-a181-4f12-bf64-6f3da6e6b746">
 
 
 
