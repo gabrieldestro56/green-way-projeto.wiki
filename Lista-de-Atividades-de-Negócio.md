@@ -3,26 +3,31 @@
 [+] Realiza o cadastro de perfil.
 * Entrada: Informa dados pessoais do cliente (Nome completo, telefone, endereço).
 
-[+] Edita dados do perfil.
+[+] Editar dados do perfil.
 * Entrada: Informa os dados pessoais do cliente que serão atualizados e seus novos valores.
 
-[+] Realiza o cadastro do veículo.
+[+] Realizar cadastro do veículo.
 * Entrada: Informa especificações de modelo e placa do veículo.
 
-[+] Solicita cálculo de rota.
-* Entrada: Informa destino da viagem e o veículo que será utilizado.
+[+] Selecionar Veículo.
+* Entrada: Informa o veículo cadastrado que fará a viagem.
+
+[+] Preencher informações da rota.
+* Entrada: Preenche as informações da rota.
+
+[+] Solicitar cálculo de rota.
+
+[+] Utilizar rota gerada.
 
 ## <b>GreenWay</b>
 
-[+] Armazena dados do cliente na base de dados.
+[+] Receber a rota de destino do veículo.
 
-[+] Armazena dados do veículo na base de dados.
+[+] Calcular estatísticas da viagem.
 
-[+] Recebe solicitação de edição de perfil do cliente e armazena dados atualizados na base de dados.
+[+] Escolher combustível mais econômico.
 
-[+] Recebe a rota de destino do veículo e calcula estatísticas da viagem.
-
-[+] Retorna o relatório da rota.
+[+] Retornar o relatório de rota.
 * Saída: Retorna relatório da rota solicitada pelo cliente através dos parâmetros fornecidos.
 
 ***
