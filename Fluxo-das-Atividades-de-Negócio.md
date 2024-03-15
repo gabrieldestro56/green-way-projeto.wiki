@@ -7,13 +7,13 @@
 
 ## Processo de Edição de Perfil
 
-<img width="1189" alt="Screenshot 2024-03-08 at 18 58 36" src="https://github.com/httpDerpyy/green-way-projeto/assets/103201200/db54b0ad-8058-4d68-839d-064fd731c9d5">
+<img width="714" alt="Screenshot 2024-03-15 at 18 10 35" src="https://github.com/httpDerpyy/green-way-projeto/assets/103201200/ac05b62c-0af0-403b-9622-715119367aad">
 
 
 
 ## Processo de Cálculo de Rota
 
-<img width="1128" alt="Screenshot 2024-03-08 at 18 58 10" src="https://github.com/httpDerpyy/green-way-projeto/assets/103201200/2ff79e31-fa20-40fb-ad14-0f79bf0c12a2">
+<img width="1015" alt="Screenshot 2024-03-15 at 18 11 09" src="https://github.com/httpDerpyy/green-way-projeto/assets/103201200/31d4e4fb-dd5f-4dbe-a6c4-b6e777a99c2a">
 
 
 
