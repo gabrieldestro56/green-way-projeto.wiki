@@ -1,7 +1,10 @@
 ## <b>Cliente</b>
 
 [+] Realizar o cadastro de perfil.
-* Entrada: Informa dados pessoais do cliente (Nome completo, telefone, endereço).
+* Entrada: Informa dados pessoais do cliente (Nome completo, telefone, E-mail, senha).
+
+[+] Realizar o login?
+* Entrada: Informa dados pessoais do cliente (E-mail, senha).
 
 [+] Editar dados do perfil.
 * Entrada: Informa os dados pessoais do cliente que serão atualizados e seus novos valores.
