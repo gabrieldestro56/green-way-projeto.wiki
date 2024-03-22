@@ -1,4 +1,3 @@
-
 Tela Menu
  
 Tela Realizar o Cadastro de Perfil
@@ -9,4 +8,10 @@ Tela Editar Perfil
 
 Tela Realizar cadastro do veículo
 
-Tela Solicitar Cálculo de Rota e 
+Tela Solicitar Cálculo de Rota
+
+Tela Selecionar Veículo
+
+Preencher Informações da Rota
+
+Utilizar Rota Gerada
