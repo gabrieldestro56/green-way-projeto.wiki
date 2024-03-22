@@ -1,6 +1,6 @@
 Tela Menu
  
-![WhatsApp Image 2024-03-22 at 18 39 31](https://github.com/httpDerpyy/green-way-projeto/assets/84588132/9ce72814-e8db-4591-abf3-4e20cba58543)
+<img style="max-width: 50%;"> ![WhatsApp Image 2024-03-22 at 18 39 31](https://github.com/httpDerpyy/green-way-projeto/assets/84588132/9ce72814-e8db-4591-abf3-4e20cba58543)</img>
 
 Tela Realizar o Cadastro de Perfil
 ![WhatsApp Image 2024-03-22 at 18 39 31 (2)](https://github.com/httpDerpyy/green-way-projeto/assets/84588132/c50bb1af-5cb0-4b29-819b-f3dd7ff1cca8)
