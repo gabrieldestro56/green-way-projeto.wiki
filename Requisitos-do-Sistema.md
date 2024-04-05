@@ -1,4 +1,4 @@
-##Requisitos Funcionais
+# Requisitos Funcionais
 * RF01: O sistema deve solicitar informações pessoais do usuário para cadastro (Nome completo, telefone, E-mail, senha).
 * RF02: O sistema deve solicitar informações de login ao usuário (E-mail, senha).
 * RF03: O sistema deve solicitar informações para edição do perfil ao usuário(Nome completo, telefone, E-mail, senha).
