@@ -36,7 +36,7 @@
 
 <img src='https://github.com/httpDerpyy/green-way-projeto/assets/84588132/4cb71afd-b299-4644-af2d-3f02be9de3f2' width="200" height="425"/>
 
-
+|||||
 | ------------- | ------------- | ------------- | ------------- |
 | **Gabriel Destro**  | **Enzo Porfirio**  | **Ana Beatriz Tavares** | **Bruno Andwele** |
 | *24.122.059-9*  | *24.122.003-7*  | *24.122.019-3* | *24.122.030-0*
