@@ -10,7 +10,7 @@
 * Entrada: Informa os dados pessoais do cliente que serão atualizados e seus novos valores.
 
 [+] Realizar cadastro do veículo.
-* Entrada: Informa especificações de modelo e placa do veículo.
+* Entrada: Informa especificações de modelo, placa e consumo médio do veículo.
 
 [+] Selecionar Veículo.
 * Entrada: Informa o veículo cadastrado que fará a viagem.
