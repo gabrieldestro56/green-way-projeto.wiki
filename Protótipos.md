@@ -36,9 +36,30 @@
 
 <img src='https://github.com/httpDerpyy/green-way-projeto/assets/84588132/4cb71afd-b299-4644-af2d-3f02be9de3f2' width="200" height="425"/>
 
-|||||
-| ------------- | ------------- | ------------- | ------------- |
-| **Gabriel Destro**  | **Enzo Porfirio**  | **Ana Beatriz Tavares** | **Bruno Andwele** |
-| *24.122.059-9*  | *24.122.003-7*  | *24.122.019-3* | *24.122.030-0*
+
+***
+
+## Alunos e participações:
+
+### Ana Beatriz Tavares Malheiro - RA: 24.122.019-3
+
+* Tela de Login - slide 2
+* Tela de Cadastro - slide 3
+* Tela de editar perfil - slide 9
+
+### Bruno Andwele Alves Antunes - RA: 24.122.030-0
+
+* Tela de preencher informações da rota - slide 7
+* Tela de utilização de rota com relatório - slide 8
+
+### Enzo Pacheco Porfirio - RA: 24.122.003-7
+
+* Pagina de rosto - slide 1
+* Menu principal - slide 4
+
+### Gabriel Destro - RA: 24.122.059-9
+
+* Tela de selecionar veículo para rota - slide 5
+* Tela para cadastro de veículo - slide 6
 
 
