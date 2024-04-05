@@ -10,7 +10,7 @@
 ## Tela Realizar o Login
 <img src='https://github.com/httpDerpyy/green-way-projeto/assets/84588132/9ce72814-e8db-4591-abf3-4e20cba58543' width="200" height="425"/>
 <img src='https://github.com/httpDerpyy/green-way-projeto/assets/84588132/c50bb1af-5cb0-4b29-819b-f3dd7ff1cca8' width="200" height="425"/>
-![GreenWay (1)](https://github.com/httpDerpyy/green-way-projeto/assets/91479667/d1896b63-66ce-4c06-b37c-0df14ca53e38)
+<img src='https://github.com/httpDerpyy/green-way-projeto/assets/91479667/d1896b63-66ce-4c06-b37c-0df14ca53e38' width="200" height="425"/>
 
 
 ## Tela Editar Perfil
