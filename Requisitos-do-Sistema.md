@@ -13,3 +13,8 @@
 * RF12: O sistema deve calcular uma estimativa de consumo de combustível até o endereço de destino.
 * RF13: O sistema deve mostrar relatório da rota solicitada pelo usuário.(Combustível mais econômico recomendado, distância total, consumo estimado).  
 * RF14: O sistema deve mostrar toda rota até o endereço de destino ao usuário.
+
+#StakeHolder
+* SH01: Motoristas de veículos automotivos
+* SH02: Empresas de transporte (transportadoras)
+* SH03: Concorrentes como GoogleMAPS e Waze.
