@@ -11,5 +11,5 @@
 * RF10: O sistema deve calcular a rota mais sustentável até o endereço de destino informado pelo usuário.
 * RF11: O sistema deve verificar qual o combustível mais econômico para o veículo selecionado pelo usuário.
 * RF12: O sistema deve calcular uma estimativa de consumo de combustível até o endereço de destino.
-* RF13: O sistema deve mostrar relatório da rota solicitada pelo usuário.
+* RF13: O sistema deve mostrar relatório da rota solicitada pelo usuário.(Combustível mais econômico recomendado, distância total, consumo estimado).  
 * RF14: O sistema deve mostrar toda rota até o endereço de destino ao usuário.
