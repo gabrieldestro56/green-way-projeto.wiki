@@ -6,7 +6,7 @@
 * RF05: O sistema pode cadastrar mais de um veículo. 
 * RF06: O sistema deve mostrar ao usuário a lista de veículos já cadastrados.
 * RF07: O sistema deve permitir que o usuário selecione um veículo para a rota. 
-* RF08: O sistema deve solicitar informações da rota ao usuário. (Endereço)
+* RF08: O sistema deve solicitar ao usuário informações da rota.(Endereço)
 * RF09: O sistema pode mostrar endereços semelhantes ao endereço de destino informado pelo usuário.
 * RF10: O sistema deve calcular a rota mais sustentável até o endereço de destino informado pelo usuário.
 * RF11: O sistema deve verificar qual o combustível mais econômico para o veículo selecionado pelo usuário.
