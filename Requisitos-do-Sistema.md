@@ -14,7 +14,15 @@
 * RF13: O sistema deve mostrar relatório da rota solicitada pelo usuário.(Combustível mais econômico recomendado, distância total, consumo estimado).  
 * RF14: O sistema deve mostrar toda rota até o endereço de destino ao usuário.
 
-#StakeHolder
+# Requisitos Não Funcionais
+
+### Qualidade
+* RNF01: O sistema deve ter um tempo de resposta de no máximo 2 segundos para o carregamento das páginas.
+* RNF02: O sistema deve permanecer em funcionamento 24 horas por dia / 7 dias por semanapara garantir que os motoristas possam acessá-lo sempre que necessário.
+* RNF03:
+
+# StakeHolders
 * SH01: Motoristas de veículos automotivos
 * SH02: Empresas de transporte (transportadoras)
-* SH03: Concorrentes como GoogleMAPS e Waze.
+* SH03: Equipe de Desenvolvimento e Manutenção do Software
+
