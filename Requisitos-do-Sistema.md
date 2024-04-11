@@ -14,6 +14,8 @@
 * **RF13:** O sistema deve mostrar relatório da rota solicitada pelo usuário.(Combustível mais econômico recomendado, distância total, consumo estimado).  
 * **RF14:** O sistema deve mostrar toda rota até o endereço de destino ao usuário.
 
+***
+
 # Requisitos Não Funcionais
 
 ### Restrições de Qualidade
@@ -26,6 +28,8 @@
 * **RNF05:** O sistema deve ser desenvolvido utilizando a linguagem Javascript.
 * **RNF06:** O sistema deve ser compatível para sistemas operacionais iOS (versão mínima 12) e Android (versão mínima 9), garantindo uma experiência consistente em diferentes dispositivos.
 * **RNF07:** O sistema deve ser protegido à ataques DDoS, de modo a identificar e bloquear tráfego malicioso de forma proativa, mantendo a disponibilidade e a integridade do sistema durante potenciais ataques.
+
+***
 
 # StakeHolders
 * **SH01:** Motoristas de veículos automotivos
