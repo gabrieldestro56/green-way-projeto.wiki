@@ -89,13 +89,13 @@
 # StakeHolders
 <table>
 <tr>
-<td><b>SH01</b></td> <td> Motoristas de veículos automotivos </td>
+<td><b>SH01</b></td> <td> Motoristas de veículos automotivos </td> <td> Os motoristas usarão o aplicativo no dia a dia</td>
 </tr>
 <tr>
-<td><b>SH02</b></td> <td> Empresas de transporte (transportadoras) </td>
+<td><b>SH02</b></td> <td> Empresas de transporte (transportadoras) </td> <td> Usarão o aplicativo para otimizar as rotas de entrega e economizar combustível</td>
 </tr>
 <tr>
-<td><b>SH03</b></td> <td> Equipe de Desenvolvimento e Manutenção do Software </td>
+<td><b>SH03</b></td> <td> Equipe de Desenvolvimento e Manutenção do Software </td> <td> Serão os responsáveis por manter o sistema funcionando e atualizando</td>
 </tr>
 </table>
 
