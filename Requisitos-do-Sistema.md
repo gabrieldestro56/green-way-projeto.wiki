@@ -22,7 +22,7 @@
 * **RNF01:** O sistema deve ter um tempo de resposta de no máximo 2 segundos para o carregamento das páginas.
 * **RNF02:** O sistema deve permanecer em funcionamento 95% do tempo estabelecido (24 horas por dia, 7 dias por semana) para garantir que os motoristas possam acessá-lo sempre que necessário.
 * **RNF03:** O sistema deve ter no mínimo, uma cobertura de 75% de testes automatizados e manuais em suas funcionalidades, de modo a garantir a qualidade do software e identificar rapidamente possíveis problemas.
-* **RNF04:** O sistema deve cumprir os padrões de segurança de dados, como o LDPR (Lei Geral de Proteção de Dados) para proteger as informações pessoais dos usuários, gerando melhor confiança pelo usuário.
+* **RNF04:** O sistema deve cumprir os padrões de segurança de dados, como o LGPD (Lei Geral de Proteção de Dados) para proteger as informações pessoais dos usuários, gerando melhor confiança pelo usuário.
 
 ### Restrições Técnicas
 * **RNF05:** O sistema deve ser desenvolvido utilizando a linguagem Javascript.
