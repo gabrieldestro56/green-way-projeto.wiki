@@ -12,6 +12,7 @@
 </tr>
 <tr>
 <td><b>RF04</b></td> <td>O sistema deve solicitar informações ao usuário do veículo para cadastro.(Placa do veículo, Modelo, Consumo médio)</td>
+</tr>
 <td><b>RF05</b></td> <td>O sistema deve mostrar ao usuário a lista de veículos já cadastrados.</td>
 </tr>
 <tr>
