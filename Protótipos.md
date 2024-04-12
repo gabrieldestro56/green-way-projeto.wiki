@@ -42,25 +42,11 @@
 
 ## Alunos e participações:
 
-### Ana Beatriz Tavares Malheiro - RA: 24.122.019-3
-
-* Tela de Login - slide 2
-* Tela de Cadastro - slide 3
-* Tela de editar perfil - slide 9
-
-### Bruno Andwele Alves Antunes - RA: 24.122.030-0
-
-* Tela de preencher informações da rota - slide 7
-* Tela de utilização de rota com relatório - slide 8
-
-### Enzo Pacheco Porfirio - RA: 24.122.003-7
-
-* Pagina de rosto - slide 1
-* Menu principal - slide 4
-
-### Gabriel Destro - RA: 24.122.059-9
-
-* Tela de selecionar veículo para rota - slide 5
-* Tela para cadastro de veículo - slide 6
-
+| <img src="https://avatars.githubusercontent.com/u/77218433?v=4" alt="Gabriel Destro" width="150"/>  | <img src="https://avatars.githubusercontent.com/u/91479667?v=4" alt="Enzo Porfirio" width="150"/> | <img src="https://avatars.githubusercontent.com/u/84588132?v=4" alt="Ana Beatriz Tavares" width="150"/>  | <img src="https://avatars.githubusercontent.com/u/103201200?v=4" alt="Bruno Andwele" width="150"/> |
+| ------------- | ------------- | ------------- | ------------- |
+| **Gabriel Destro**  | **Enzo Porfirio**  | **Ana Beatriz Tavares** | **Bruno Andwele** |
+| *24.122.059-9*  | *24.122.003-7*  | *24.122.019-3* | *24.122.030-0*
+| Tela de selecionar veículo para rota - slide 5 | Pagina de rosto - slide 1 | Tela de Login - slide 2 | Tela de preencher informações da rota - slide 7
+| Tela para cadastro de veículo - slide 6 | Menu principal - slide 4 | Tela de Cadastro - slide 3 | Tela de utilização de rota com relatório - slide 8
+| -------------------------- | -------------------------- | Tela de editar perfil - slide 9 | -------------------------- |
 
