@@ -12,36 +12,28 @@
 </tr>
 <tr>
 <td><b>RF04</b></td> <td>O sistema deve solicitar informações ao usuário do veículo para cadastro.(Placa do veículo, Modelo, Consumo médio)</td>
+<td><b>RF05</b></td> <td>O sistema deve mostrar ao usuário a lista de veículos já cadastrados.</td>
 </tr>
 <tr>
-<td><b>RF05</b></td> <td>O sistema pode cadastrar mais de um veículo.</td>
+<td><b>RF06</b></td> <td>O sistema deve permitir que o usuário selecione um veículo para a rota.</td>
 </tr>
 <tr>
-<td><b>RF06</b></td> <td>O sistema deve mostrar ao usuário a lista de veículos já cadastrados.</td>
+<td><b>RF07</b></td> <td>O sistema deve solicitar ao usuário informações da rota.(Endereço)</td>
 </tr>
 <tr>
-<td><b>RF07</b></td> <td>O sistema deve permitir que o usuário selecione um veículo para a rota.</td>
+<td><b>RF08</b></td> <td>O sistema pode mostrar endereços semelhantes ao endereço de destino informado pelo usuário.</td>
 </tr>
 <tr>
-<td><b>RF08</b></td> <td>O sistema deve solicitar ao usuário informações da rota.(Endereço)</td>
+<td><b>RF09</b></td> <td>O sistema deve indicar qual o combustível mais econômico para o veículo selecionado pelo usuário.</td>
 </tr>
 <tr>
-<td><b>RF09</b></td> <td>O sistema pode mostrar endereços semelhantes ao endereço de destino informado pelo usuário.</td>
+<td><b>RF10</b></td> <td>O sistema deve calcular uma estimativa de consumo de combustível até o endereço de destino.</td>
 </tr>
 <tr>
-<td><b>RF10</b></td> <td>O sistema deve calcular a rota mais sustentável até o endereço de destino informado pelo usuário.</td>
+<td><b>RF11</b></td> <td>O sistema deve mostrar relatório da rota solicitada pelo usuário.(Combustível mais econômico recomendado, distância total, consumo estimado).</td>
 </tr>
 <tr>
-<td><b>RF11</b></td> <td>O sistema deve verificar qual o combustível mais econômico para o veículo selecionado pelo usuário.</td>
-</tr>
-<tr>
-<td><b>RF12</b></td> <td>O sistema deve calcular uma estimativa de consumo de combustível até o endereço de destino.</td>
-</tr>
-<tr>
-<td><b>RF13</b></td> <td>O sistema deve mostrar relatório da rota solicitada pelo usuário.(Combustível mais econômico recomendado, distância total, consumo estimado).</td>
-</tr>
-<tr>
-<td><b>RF14</b></td> <td>O sistema deve mostrar toda rota até o endereço de destino ao usuário.</td>
+<td><b>RF12</b></td> <td>O sistema deve mostrar toda rota até o endereço de destino ao usuário.</td>
 </tr>
 <table>
 
@@ -89,7 +81,7 @@
 # StakeHolders
 <table>
 <tr>
-<td><b>SH01</b></td> <td> Motoristas de veículos automotivos </td> <td> Os motoristas usarão o aplicativo no dia a dia</td>
+<td><b>SH01</b></td> <td> Motoristas de veículos automotivos </td> <td> Os motoristas usarão o aplicativo no dia a dia para otimizar as suas rotas e economizar combustível.</td>
 </tr>
 <tr>
 <td><b>SH02</b></td> <td> Empresas de transporte (transportadoras) </td> <td> Usarão o aplicativo para otimizar as rotas de entrega e economizar combustível</td>
