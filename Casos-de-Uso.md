@@ -1,7 +1,7 @@
 # **Tabela de Associação**
 
 <table>
-<td><b>RF01</b></td> <td>UC-01 Realizar Cadastro</td>
+<td><b>RF01</b></td> <td>UC-01 - Realizar Cadastro</td>
 </tr>
 <tr>
 <td><b>RF02</b></td> <td>O sistema deve solicitar informações ao usuário para edição do perfil(Nome completo, telefone, E-mail, senha).</td>
