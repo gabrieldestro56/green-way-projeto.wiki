@@ -1,11 +1,7 @@
 # **Tabela de Associação**
 
 <table>
-<tr>
-<td><b>RF01</b></td>UC-01 Realizar Cadastro<td></td>
-</tr>
-<tr>
-<td><b>RF02</b></td> <td>O sistema deve solicitar informações de login ao usuário (E-mail, senha).</td>
+<td><b>RF02</b></td> <td>>UC-01 Realizar Cadastro</td>
 </tr>
 <tr>
 <td><b>RF03</b></td> <td>O sistema deve solicitar informações ao usuário para edição do perfil(Nome completo, telefone, E-mail, senha).</td>
