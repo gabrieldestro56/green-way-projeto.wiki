@@ -1,6 +1,7 @@
 # **Tabela de Associação**
 
 <table>
-<td><b>RF01</b></td><td>UC_01<td>Realizar Cadastro</td></td>
+<td><b>Requisitos</b></td>Casos de Uso</td></td>
+<td><b>RF01</b></td>UC_01 Realizar Cadastro</td></td>
 </tr>
 <table>
