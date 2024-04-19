@@ -1,1 +1,1 @@
-# **Tabela de Relações**
+# **Tabela de Associação**
