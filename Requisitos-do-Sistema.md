@@ -28,7 +28,7 @@
 <td><b>RF09</b></td> <td>O sistema deve mostrar relatório da rota solicitada pelo usuário.(Combustível mais econômico recomendado, distância total, consumo estimado).</td>
 </tr>
 <tr>
-<td><b>RF10</b></td> <td>O sistema deve mostrar na tela toda rota até o endereço de destino ao usuário.</td>
+<td><b>RF10</b></td> <td>O sistema deve mostrar na tela todo o percurso da rota até o endereço de destino do usuário.</td>
 </tr>
 <table>
 
