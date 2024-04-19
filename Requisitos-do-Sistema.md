@@ -25,16 +25,10 @@
 <td><b>RF08</b></td> <td>O sistema pode mostrar endereços semelhantes ao endereço de destino informado pelo usuário.</td>
 </tr>
 <tr>
-<td><b>RF09</b></td> <td>O sistema deve indicar qual o combustível mais econômico para o veículo selecionado pelo usuário.</td>
-</tr>
-<tr>
-<td><b>RF10</b></td> <td>O sistema deve calcular uma estimativa de consumo de combustível até o endereço de destino.</td>
-</tr>
-<tr>
 <td><b>RF11</b></td> <td>O sistema deve mostrar relatório da rota solicitada pelo usuário.(Combustível mais econômico recomendado, distância total, consumo estimado).</td>
 </tr>
 <tr>
-<td><b>RF12</b></td> <td>O sistema deve mostrar toda rota até o endereço de destino ao usuário.</td>
+<td><b>RF12</b></td> <td>O sistema deve mostrar na tela toda rota até o endereço de destino ao usuário.</td>
 </tr>
 <table>
 
