@@ -1,7 +1,1 @@
-# **Tabela de Associação**
-
-<table>
-<td><b>Requisitos</b></td>Casos de Uso</td></td>
-<td><b>RF01</b></td>UC_01 Realizar Cadastro</td></td>
-</tr>
-<table>
+<img width="355" alt="image" src="https://github.com/httpDerpyy/green-way-projeto/assets/103201200/f38317e9-fdd5-42cd-a38e-052c2887d813">
