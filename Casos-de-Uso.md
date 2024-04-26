@@ -1,6 +1,6 @@
 # **Diagrama de Casos de Uso**
 
-![image](https://github.com/httpDerpyy/green-way-projeto/assets/91479667/a6f8ddeb-c830-4b9a-9fde-b3ad17427563)
+![image](https://github.com/httpDerpyy/green-way-projeto/assets/91479667/8c8195ad-960a-4370-8fb1-a281baee4104)
 
 
 # **Tabela de Associação**
