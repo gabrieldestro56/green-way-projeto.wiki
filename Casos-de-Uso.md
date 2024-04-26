@@ -22,6 +22,9 @@
 <td>RF04</td><td>UC_04 Cadastrar Veículo</td>
 </tr>
 <tr>
-<td>RF05 <br>RF06 <br>RF07<br> RF08<br> RF09<br> RF10</td><td>UC_05 Solicitar Rota</td>
+<td>RF07<br> RF08<br> RF09<br> RF10</td><td>UC_05 Solicitar Rota</td>
+</tr>
+<tr>
+<td>RF05 <br>RF06</td><td>UC_06 Selecionar Veículo</td>
 </tr>
 <table>
