@@ -1,4 +1,4 @@
 # Modelo de Domínio
 
 ## Domínio GreenWay
-![image](https://github.com/httpDerpyy/green-way-projeto/assets/103201200/a7010953-1661-4d7a-9440-bd67d3f413a6)
+![image](https://github.com/httpDerpyy/green-way-projeto/assets/103201200/ba3f3601-7d98-4f6a-beb4-9834e9130166)
