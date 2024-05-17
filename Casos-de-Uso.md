@@ -1,6 +1,6 @@
 # **Diagrama de Casos de Uso**
 
-![image](https://github.com/httpDerpyy/green-way-projeto/assets/91479667/8c8195ad-960a-4370-8fb1-a281baee4104)
+<img width="532" alt="Screenshot 2024-05-17 at 16 00 43" src="https://github.com/httpDerpyy/green-way-projeto/assets/103201200/5cbb69c5-097b-40f5-a8df-bb43730b42a7">
 
 
 # **Tabela de Associação**
@@ -23,8 +23,5 @@
 </tr>
 <tr>
 <td>RF07<br> RF08<br> RF09<br> RF10</td><td>UC_05 Solicitar Rota</td>
-</tr>
-<tr>
-<td>RF05 <br>RF06</td><td>UC_06 Selecionar Veículo</td>
 </tr>
 <table>
