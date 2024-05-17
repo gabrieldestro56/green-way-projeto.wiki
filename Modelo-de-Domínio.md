@@ -1,4 +1,4 @@
-![image](https://github.com/httpDerpyy/green-way-projeto/assets/103201200/ba3f3601-7d98-4f6a-beb4-9834e9130166)
+![image](https://github.com/httpDerpyy/green-way-projeto/assets/103201200/bcf0e08f-416e-4813-94e7-c43b5d0fce91)
 
 <table>
   <tr>
