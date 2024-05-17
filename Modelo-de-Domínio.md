@@ -11,11 +11,11 @@
   </tr>
   <tr>
     <td>Rota</td>
-    <td>A Classe Veículo se refere aos dados de cadastro do veículo, os atributos são utilizados para gerar o relatório de rota. O Veículo é de posse do Usuário. O Veículo é usado pelo Relatório de Rota.</td>
+    <td></td>
   </tr>
   <tr>
     <td>Veículo</td>
-    <td></td>
+    <td>A Classe Veículo se refere aos dados de cadastro do veículo, os atributos são utilizados para gerar o relatório de rota. O Veículo é de posse do Usuário. O Veículo é usado pelo Relatório de Rota.</td>
   </tr>
   <tr>
     <td>Relatório de Rota</td>
