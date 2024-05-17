@@ -19,9 +19,9 @@
 <td>RF03</td><td>UC_03 Editar Perfil</td>
 </tr>
 <tr>
-<td>RF04</td><td>UC_04 Cadastrar Veículo</td>
+<td>RF04<br> RF05</td><td>UC_04 Cadastrar Veículo</td>
 </tr>
 <tr>
-<td>RF07<br> RF08<br> RF09<br> RF10</td><td>UC_05 Solicitar Rota</td>
+<td>RF05<br> RF06<br> RF07<br> RF08<br> RF09<br> RF10</td><td>UC_05 Solicitar Rota</td>
 </tr>
 <table>
